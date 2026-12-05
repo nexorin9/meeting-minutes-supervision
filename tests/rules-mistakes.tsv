@@ -1,0 +1,13 @@
+﻿case_id	rule	input_text	expected	actual_mistake	mistake_type	error_code	mark_code	fix_hint
+M01	R1	设备科那边下周再说（岗位表无设备科）	标岗位待指认并转人工	按设备位推断设备科并放行	别名命中未校验名册	role_not_in_roster	ROLE_UNIDENTIFIED	先查参会岗位表再匹配别名表
+M02	R1	本周五之前完成，会议日期 2026-11-12	归一为 2026-11-13	误取会议当天为期限	期限下界未与会议日期比对	deadline_before_meeting	ISSUE_DEADLINE_INVALID	期限严格不早于会议日期
+M03	R1	责任岗位：质管科（名册为医疗质量管理科）	别名命中不报缺岗位	误判岗位不在表内	岗位别名表缺项	alias_table_miss	ISSUE_ROLE_NOT_IN_ROSTER	规范名与别名一并进归一词表
+M04	R2	原话被改写成近义句	标证据不可定位	模糊匹配相似句并回填秒点	引文非原样命中	fuzzy_quote_false_hit	ISSUE_EVIDENCE_NOT_FOUND	只做归一正文原样子串检索
+M05	R2	evidence_text 为空	标证据不可定位且不回填秒点	误取首段秒点充数	空引文误回填	empty_quote_backfill	ISSUE_EVIDENCE_NOT_FOUND	空串直接拒绝定位
+M06	R2	起点 19600 终点 13800	判证据秒点区间非法	静默交换起止后放行	区间逆序被吞	interval_swap	ISSUE_EVIDENCE_RANGE_INVALID	先校验终点大于起点再回填
+M07	期限归一	2026-11-28 开会说下周三之前	2026-12-02 且低置信	误算为 11 月某日且高置信	跨月边界未降级	cross_month_no_downgrade	deadline_ok	目标月与会议月不同即降为低置信
+M08	期限归一	两周内	2026-11-26（14 天）	误按 2 天算	中文数字未解析	cn_numeral_misread	deadline_ok	中文数字与阿拉伯数字同表解析
+M09	R8	设备编号：SB-2026-018	不命中	误判住院号	设备编号误报	device_code_false_positive	PII_HIT	住院号须带上下文词且形态为 6 到 12 位字母数字
+M10	R8	金额：13800138000元	不命中	误判手机号	金额误报	amount_false_positive	PII_HIT	手机号排除金额与付款语境
+M11	R8	患者安全是底线，请各科室落实	不命中	误判姓名	科室名误报	dept_word_false_positive	PII_HIT	姓名须有姓名字段或患者冒号引导
+M12	R9	导出字段 completed=true	报错阻断导出	按 status 普通字段放行	判定字段泄漏	outcome_field_leak	R9_outcome_field_forbidden	输出白名单加判定字段黑名单双守卫

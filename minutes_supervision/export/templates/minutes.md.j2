@@ -1,0 +1,22 @@
+{% for section in sections %}
+## {{ section.title }}
+
+{% for item in section.entries %}
+### {{ item.item_no }}　{{ item.item_text }}
+
+| 责任岗位 | 期限 | 回听秒点 | 会上原话 | 依据条款号 | 状态 |
+|----------|------|----------|----------|------------|------|
+| {{ item.owner_role }} | {{ item.due_date }} | {{ item.evidence_label }} | {{ item.evidence_text }} | {{ item.basis }} | {{ item.status }} |
+
+- 依据条款号：{{ item.basis }}；{{ item.review_note }}
+{% if item.issues %}
+- 待人工确认：{{ item.issues | join('；') }}
+{% endif %}
+{% endfor %}
+{% if section.raised_by %}
+> 本节由「{{ section.raised_by }}」提出；依据条款号 {{ section.basis }}；{{ section.review_note }}
+{% else %}
+> 本节提出岗位待指认；依据条款号 {{ section.basis }}；{{ section.review_note }}
+{% endif %}
+
+{% endfor %}

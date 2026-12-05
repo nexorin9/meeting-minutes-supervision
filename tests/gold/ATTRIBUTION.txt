@@ -1,0 +1,18 @@
+README 致谢段落署名清单（供任务 15 消费；本文件只列署名与许可，不修改 README）
+
+AliMeeting（中文会议语音数据集）
+- 来源：OpenSLR 119，https://www.openslr.org/119/
+- 发布方：AliMeeting 数据集发布团队（阿里巴巴达摩院语音团队 / yufan-aslp 开源仓库）
+- 许可：Creative Commons Attribution-ShareAlike 4.0 International（CC BY-SA 4.0）
+  署名要求：使用须注明来源与许可；衍生数据须以相同方式共享。
+- 本项目用途：仅用于 tests/gold 层 2 事项抽取集的口径参考与回归测试；音频与转写原文件不随产品分发，产品仓库不携带语料本体。
+- 本轮状态：取数脚本断网降级，未下载原音频与原转写（见 tests/corpus/MANIFEST.md，degraded=true）；标注为公开语料派生的样本由院办秘书按公开会议话语风格人工匿名化改写，不复制原语料句子。
+
+《医疗质量安全核心制度要点》（18 项）
+- 文号：国卫医发〔2018〕8号
+- 用途：tests/gold 层 1 制度关联判定集的条款原文逐字引用（政府公开文件），仅作判定依据。
+- 语料副本：domain/corpus/records/core_systems_18_医疗质量安全核心制度要点18项全文.txt
+
+M2MeT 挑战赛基线（speaker/dscore 评测框架）
+- 来源：yufan-aslp/AliMeeting 开源仓库
+- 用途：说话人分离 DER 工程参考口径，不参与业务通过判定。

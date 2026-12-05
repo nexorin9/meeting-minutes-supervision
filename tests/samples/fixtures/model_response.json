@@ -1,0 +1,15 @@
+{
+  "id": "chatcmpl-local-fixture",
+  "object": "chat.completion",
+  "model": "meeting-items",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "{\"items\": [{\"item_text\": \"补齐全院急诊设备巡检记录\", \"owner_role_candidate\": \"设备科\", \"due_date_raw\": \"下周五之前\", \"evidence_quote\": \"设备科这边，下周五之前把全院急诊设备的巡检记录补齐，上次漏了三台呼吸机。\", \"evidence_char_range\": [0, 0], \"confidence\": 0.93, \"needs_review\": false, \"topic\": \"设备巡检\"}, {\"item_text\": \"统一术前讨论记录模板并补齐各科室记录\", \"owner_role_candidate\": \"医务科\", \"due_date_raw\": \"月底前\", \"evidence_quote\": \"医务科月底前把术前讨论记录模板统一一下，各科室按新模板补齐记录。\", \"evidence_char_range\": [0, 0], \"confidence\": 0.9, \"needs_review\": false, \"topic\": \"术前讨论\"}, {\"item_text\": \"补签夜班交接班本缺页\", \"owner_role_candidate\": \"护理部\", \"due_date_raw\": \"这周内\", \"evidence_quote\": \"交接班签字这个事，护理部要按制度补签，这周内完成。\", \"evidence_char_range\": [0, 0], \"confidence\": 0.86, \"needs_review\": false, \"topic\": \"交接班\"}, {\"item_text\": \"规范院区秩序管理\", \"owner_role_candidate\": \"\", \"due_date_raw\": \"\", \"evidence_quote\": \"另外，各科室要高度重视院区秩序管理，抓紧整改。\", \"evidence_char_range\": [0, 0], \"confidence\": 0.42, \"needs_review\": true, \"topic\": \"\"}]}"
+      }
+    }
+  ]
+}

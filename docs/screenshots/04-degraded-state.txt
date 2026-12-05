@@ -1,0 +1,27 @@
+# 采集命令：LLM_BASE_URL=http://127.0.0.1:18765 python3 -m minutes_supervision batch --inbox tests/samples/inbox --out out-degraded
+# 采集时间：2026-12-02 08:17:53 CST
+# 来源批次：tests/samples/inbox/2026-W45-院务会（ASR 仍指向本地协议替身 8765，模型端点指向已关闭端口 18765）
+# 说明：以下为真实运行的终端 stdout/stderr 原样捕获，凭据为假值 local-fixture，无真实密钥
+
+$ LLM_BASE_URL=http://127.0.0.1:18765 python3 -m minutes_supervision batch --inbox tests/samples/inbox --out out-degraded
+  [warn] 模型通道不可用（llm_unreachable）：本批只出转写与待人工整理标记，不产出判定
+
+批次 2026-W45-院务会｜会议号 YW-2026-044｜日期 2026-11-12｜音轨 2 条
+  转写 10 段｜事项 0 条（降级：无判定）
+  导出 → out-degraded/2026-W45-院务会
+    - minutes.md
+    - items.tsv
+    - transcript.srt
+    - speakers.csv
+    - named-terms-pending.tsv
+    - run-summary.json
+    - package.json
+
+批次汇总
+batch_id     | item_count
+-------------+-----------
+2026-W45-院务会 | 0         
+JSON: {"command": "batch", "exit_code": 0, "packages": [{"batch_id": "2026-W45-院务会", "item_count": 0}]}
+
+$ echo $?
+0

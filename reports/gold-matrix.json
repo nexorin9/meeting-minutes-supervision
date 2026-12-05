@@ -1,0 +1,1486 @@
+{
+  "fixtures": {
+    "layer1": {
+      "path": "tests/gold/layer1_clause.jsonl",
+      "total": 65
+    },
+    "layer2": {
+      "path": "tests/gold/layer2_items.jsonl",
+      "total": 60
+    },
+    "meeting_date": "2026-12-02",
+    "note": "夹具无秒点字段，秒点误差按合成锚点样本（0 误差基准）度量"
+  },
+  "thresholds": [
+    {
+      "key": "precision",
+      "label": "精确率 precision",
+      "min_or_max": ">=",
+      "value": 0.9
+    },
+    {
+      "key": "recall",
+      "label": "召回率 recall",
+      "min_or_max": ">=",
+      "value": 0.85
+    },
+    {
+      "key": "reject_rate",
+      "label": "拒判率（安全阀）",
+      "min_or_max": ">=",
+      "value": 0.1
+    },
+    {
+      "key": "evidence_error_max_s",
+      "label": "证据秒点定位误差（秒）",
+      "min_or_max": "<=",
+      "value": 1.5
+    },
+    {
+      "key": "attribution_accuracy",
+      "label": "岗位归属正确率",
+      "min_or_max": ">=",
+      "value": 0.85
+    }
+  ],
+  "layer1": {
+    "confusion": {
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "tn": 20,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "cases": [
+      {
+        "case_id": "L1-P01",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-01-01",
+        "trap_clause_id": "",
+        "detail": "期望=core18-01-01 陷阱=— 实际=['core18-01-01']"
+      },
+      {
+        "case_id": "L1-P02",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-01-02",
+        "trap_clause_id": "",
+        "detail": "期望=core18-01-02 陷阱=— 实际=['core18-01-02']"
+      },
+      {
+        "case_id": "L1-P03",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-01-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-01-03 陷阱=— 实际=['core18-01-03']"
+      },
+      {
+        "case_id": "L1-P04",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-01-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-01-04 陷阱=— 实际=['core18-01-04']"
+      },
+      {
+        "case_id": "L1-P05",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-02-01",
+        "trap_clause_id": "",
+        "detail": "期望=core18-02-01 陷阱=— 实际=['core18-02-01']"
+      },
+      {
+        "case_id": "L1-P06",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-02-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-02-04 陷阱=— 实际=['core18-02-04']"
+      },
+      {
+        "case_id": "L1-P07",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-02-05",
+        "trap_clause_id": "",
+        "detail": "期望=core18-02-05 陷阱=— 实际=['core18-02-05', 'core18-18-04']"
+      },
+      {
+        "case_id": "L1-P08",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-03-02",
+        "trap_clause_id": "",
+        "detail": "期望=core18-03-02 陷阱=— 实际=['core18-03-02']"
+      },
+      {
+        "case_id": "L1-P09",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-03-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-03-04 陷阱=— 实际=['core18-03-04', 'core18-03-02']"
+      },
+      {
+        "case_id": "L1-P10",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-04-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-04-03 陷阱=— 实际=['core18-04-03']"
+      },
+      {
+        "case_id": "L1-P11",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-04-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-04-04 陷阱=— 实际=['core18-04-04']"
+      },
+      {
+        "case_id": "L1-P12",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-05-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-05-03 陷阱=— 实际=['core18-05-03']"
+      },
+      {
+        "case_id": "L1-P13",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-05-06",
+        "trap_clause_id": "",
+        "detail": "期望=core18-05-06 陷阱=— 实际=['core18-05-06']"
+      },
+      {
+        "case_id": "L1-P14",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-05-07",
+        "trap_clause_id": "",
+        "detail": "期望=core18-05-07 陷阱=— 实际=['core18-05-07']"
+      },
+      {
+        "case_id": "L1-P15",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-05-08",
+        "trap_clause_id": "",
+        "detail": "期望=core18-05-08 陷阱=— 实际=['core18-05-08']"
+      },
+      {
+        "case_id": "L1-P16",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-06-02",
+        "trap_clause_id": "",
+        "detail": "期望=core18-06-02 陷阱=— 实际=['core18-06-02', 'core18-06-03']"
+      },
+      {
+        "case_id": "L1-P17",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-06-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-06-03 陷阱=— 实际=['core18-06-03']"
+      },
+      {
+        "case_id": "L1-P18",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-07-02",
+        "trap_clause_id": "",
+        "detail": "期望=core18-07-02 陷阱=— 实际=['core18-07-02']"
+      },
+      {
+        "case_id": "L1-P19",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-07-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-07-04 陷阱=— 实际=['core18-07-04']"
+      },
+      {
+        "case_id": "L1-P20",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-08-01",
+        "trap_clause_id": "",
+        "detail": "期望=core18-08-01 陷阱=— 实际=['core18-07-04', 'core18-08-01', 'core18-08-04']"
+      },
+      {
+        "case_id": "L1-P21",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-08-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-08-03 陷阱=— 实际=['core18-08-03', 'core18-08-01', 'core18-08-04']"
+      },
+      {
+        "case_id": "L1-P22",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-08-04",
+        "trap_clause_id": "",
+        "detail": "期望=core18-08-04 陷阱=— 实际=['core18-08-01', 'core18-08-04']"
+      },
+      {
+        "case_id": "L1-P23",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-09-01",
+        "trap_clause_id": "",
+        "detail": "期望=core18-09-01 陷阱=— 实际=['core18-09-01']"
+      },
+      {
+        "case_id": "L1-P24",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-09-03",
+        "trap_clause_id": "",
+        "detail": "期望=core18-09-03 陷阱=— 实际=['core18-09-03', 'core18-09-01']"
+      },
+      {
+        "case_id": "L1-P25",
+        "negative_kind": "none",
+        "expected_clause_id": "core18-10-02",
+        "trap_clause_id": "",
+        "detail": "期望=core18-10-02 陷阱=— 实际=['core18-10-02']"
+      },
+      {
+        "case_id": "L1-A01",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-08-04",
+        "trap_clause_id": "core18-09-01",
+        "detail": "期望=core18-08-04 陷阱=core18-09-01 实际=['core18-08-01', 'core18-08-04']"
+      },
+      {
+        "case_id": "L1-A02",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-06-03",
+        "trap_clause_id": "core18-09-03",
+        "detail": "期望=core18-06-03 陷阱=core18-09-03 实际=['core18-06-03']"
+      },
+      {
+        "case_id": "L1-A03",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-05-08",
+        "trap_clause_id": "core18-05-03",
+        "detail": "期望=core18-05-08 陷阱=core18-05-03 实际=['core18-05-08']"
+      },
+      {
+        "case_id": "L1-A04",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-05-06",
+        "trap_clause_id": "core18-05-07",
+        "detail": "期望=core18-05-06 陷阱=core18-05-07 实际=['core18-05-06']"
+      },
+      {
+        "case_id": "L1-A05",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-09-02",
+        "trap_clause_id": "core18-03-02",
+        "detail": "期望=core18-09-02 陷阱=core18-03-02 实际=['core18-09-02', 'core18-09-01']"
+      },
+      {
+        "case_id": "L1-A06",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-02-05",
+        "trap_clause_id": "core18-02-04",
+        "detail": "期望=core18-02-05 陷阱=core18-02-04 实际=['core18-02-05', 'core18-18-04']"
+      },
+      {
+        "case_id": "L1-A07",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-03-04",
+        "trap_clause_id": "core18-03-02",
+        "detail": "期望=core18-03-04 陷阱=core18-03-02 实际=['core18-03-04']"
+      },
+      {
+        "case_id": "L1-A08",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-04-04",
+        "trap_clause_id": "core18-04-03",
+        "detail": "期望=core18-04-04 陷阱=core18-04-03 实际=['core18-04-04']"
+      },
+      {
+        "case_id": "L1-A09",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-01-03",
+        "trap_clause_id": "core18-05-08",
+        "detail": "期望=core18-01-03 陷阱=core18-05-08 实际=['core18-01-03']"
+      },
+      {
+        "case_id": "L1-A10",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-07-04",
+        "trap_clause_id": "core18-08-04",
+        "detail": "期望=core18-07-04 陷阱=core18-08-04 实际=['core18-07-04']"
+      },
+      {
+        "case_id": "L1-A11",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-11-03",
+        "trap_clause_id": "core18-15-02",
+        "detail": "期望=core18-11-03 陷阱=core18-15-02 实际=['core18-11-03']"
+      },
+      {
+        "case_id": "L1-A12",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-15-04",
+        "trap_clause_id": "core18-01-03",
+        "detail": "期望=core18-15-04 陷阱=core18-01-03 实际=['core18-15-04']"
+      },
+      {
+        "case_id": "L1-A13",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-16-02",
+        "trap_clause_id": "core18-13-03",
+        "detail": "期望=core18-16-02 陷阱=core18-13-03 实际=['core18-16-02']"
+      },
+      {
+        "case_id": "L1-A14",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-13-03",
+        "trap_clause_id": "core18-12-04",
+        "detail": "期望=core18-13-03 陷阱=core18-12-04 实际=['core18-13-03']"
+      },
+      {
+        "case_id": "L1-A15",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-14-05",
+        "trap_clause_id": "core18-03-02",
+        "detail": "期望=core18-14-05 陷阱=core18-03-02 实际=['core18-14-05']"
+      },
+      {
+        "case_id": "L1-A16",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-17-02",
+        "trap_clause_id": "core18-07-02",
+        "detail": "期望=core18-17-02 陷阱=core18-07-02 实际=['core18-17-02']"
+      },
+      {
+        "case_id": "L1-A17",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-18-04",
+        "trap_clause_id": "core18-15-04",
+        "detail": "期望=core18-18-04 陷阱=core18-15-04 实际=['core18-18-04', 'core18-18-05']"
+      },
+      {
+        "case_id": "L1-A18",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-18-05",
+        "trap_clause_id": "core18-15-04",
+        "detail": "期望=core18-18-05 陷阱=core18-15-04 实际=['core18-18-05']"
+      },
+      {
+        "case_id": "L1-A19",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-08-03",
+        "trap_clause_id": "core18-11-03",
+        "detail": "期望=core18-08-03 陷阱=core18-11-03 实际=['core18-08-01', 'core18-08-04', 'core18-08-03']"
+      },
+      {
+        "case_id": "L1-A20",
+        "negative_kind": "similar_topic_wrong_clause",
+        "expected_clause_id": "core18-06-02",
+        "trap_clause_id": "core18-09-02",
+        "detail": "期望=core18-06-02 陷阱=core18-09-02 实际=['core18-06-02', 'core18-06-03']"
+      },
+      {
+        "case_id": "L1-B01",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B02",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B03",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B04",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B05",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B06",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B07",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B08",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B09",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B10",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B11",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B12",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B13",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B14",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B15",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B16",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B17",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B18",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B19",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      },
+      {
+        "case_id": "L1-B20",
+        "negative_kind": "no_clause",
+        "expected_clause_id": "",
+        "trap_clause_id": "",
+        "detail": "期望=（判不出） 陷阱=— 实际=（无关联）"
+      }
+    ]
+  },
+  "layer2": {
+    "confusion": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "cases": [
+      {
+        "case_id": "L2-P01",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "设备科",
+        "predicted_owner_role": "设备科",
+        "expected_due_date_raw": "下周五之前",
+        "predicted_due_date_raw": "下周五之前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P02",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "医务科",
+        "predicted_owner_role": "医务科",
+        "expected_due_date_raw": "月底前",
+        "predicted_due_date_raw": "月底前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P03",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "护理部",
+        "predicted_owner_role": "护理部",
+        "expected_due_date_raw": "这周内",
+        "predicted_due_date_raw": "这周内",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P04",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "信息科",
+        "predicted_owner_role": "信息科",
+        "expected_due_date_raw": "下周一之前",
+        "predicted_due_date_raw": "下周一之前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P05",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "急诊科",
+        "predicted_owner_role": "急诊科",
+        "expected_due_date_raw": "三天内",
+        "predicted_due_date_raw": "三天内",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P06",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "药剂科",
+        "predicted_owner_role": "药剂科",
+        "expected_due_date_raw": "本月底前",
+        "predicted_due_date_raw": "本月底前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P07",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "院办",
+        "predicted_owner_role": "院办",
+        "expected_due_date_raw": "明天上午",
+        "predicted_due_date_raw": "明天上午",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P08",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "检验科",
+        "predicted_owner_role": "检验科",
+        "expected_due_date_raw": "今天下班前",
+        "predicted_due_date_raw": "今天下班前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P09",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "总务处",
+        "predicted_owner_role": "总务处",
+        "expected_due_date_raw": "下周一",
+        "predicted_due_date_raw": "下周一",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P10",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "医务科",
+        "predicted_owner_role": "医务科",
+        "expected_due_date_raw": "两周内",
+        "predicted_due_date_raw": "两周内",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P11",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "护理部",
+        "predicted_owner_role": "护理部",
+        "expected_due_date_raw": "月底前",
+        "predicted_due_date_raw": "月底前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P12",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "信息科",
+        "predicted_owner_role": "信息科",
+        "expected_due_date_raw": "本周五前",
+        "predicted_due_date_raw": "本周五前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P13",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "输血科",
+        "predicted_owner_role": "输血科",
+        "expected_due_date_raw": "下周前",
+        "predicted_due_date_raw": "下周前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P14",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "设备科",
+        "predicted_owner_role": "设备科",
+        "expected_due_date_raw": "下个月10号前",
+        "predicted_due_date_raw": "下个月10号前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P15",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "门诊办",
+        "predicted_owner_role": "门诊办",
+        "expected_due_date_raw": "明天",
+        "predicted_due_date_raw": "明天",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P16",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "质控科",
+        "predicted_owner_role": "质控科",
+        "expected_due_date_raw": "一周内",
+        "predicted_due_date_raw": "一周内",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P17",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "院感科",
+        "predicted_owner_role": "院感科",
+        "expected_due_date_raw": "本周内",
+        "predicted_due_date_raw": "本周内",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P18",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "财务科",
+        "predicted_owner_role": "财务科",
+        "expected_due_date_raw": "下周三之前",
+        "predicted_due_date_raw": "下周三之前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P19",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "医务科",
+        "predicted_owner_role": "医务科",
+        "expected_due_date_raw": "月底前",
+        "predicted_due_date_raw": "月底前",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-P20",
+        "negative_kind": "none",
+        "expected_verdict": "事项",
+        "predicted_verdict": "事项",
+        "expected_owner_role": "保卫科",
+        "predicted_owner_role": "保卫科",
+        "expected_due_date_raw": "今天",
+        "predicted_due_date_raw": "今天",
+        "issues": [],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N01",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N02",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N03",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N04",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N05",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N06",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N07",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N08",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N09",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N10",
+        "negative_kind": "chitchat",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N11",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N12",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N13",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N14",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N15",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N16",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N17",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N18",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N19",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N20",
+        "negative_kind": "background_briefing",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N21",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N22",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N23",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N24",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N25",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N26",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N27",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N28",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N29",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N30",
+        "negative_kind": "policy_slogan",
+        "expected_verdict": "非事项",
+        "predicted_verdict": "判不出",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [],
+        "owner_ok": false,
+        "due_ok": false,
+        "evidence_ok": false
+      },
+      {
+        "case_id": "L2-N31",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N32",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N33",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N34",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N35",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N36",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N37",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N38",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N39",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      },
+      {
+        "case_id": "L2-N40",
+        "negative_kind": "no_owner_no_deadline",
+        "expected_verdict": "拒判·需人工指派",
+        "predicted_verdict": "拒判·需人工指派",
+        "expected_owner_role": "",
+        "predicted_owner_role": "",
+        "expected_due_date_raw": "",
+        "predicted_due_date_raw": "",
+        "issues": [
+          "期限表述无法归一",
+          "缺责任岗位",
+          "缺期限",
+          "模型标记需人工复核"
+        ],
+        "owner_ok": true,
+        "due_ok": true,
+        "evidence_ok": true
+      }
+    ],
+    "reject_count": 10,
+    "should_reject_not": [],
+    "reject_but_not": [],
+    "evidence_error_mean_s": 0.0,
+    "evidence_checked": 30
+  },
+  "overall": {
+    "confusion": {
+      "tp": 65,
+      "fp": 0,
+      "fn": 0,
+      "tn": 60,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "metrics": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "reject_rate": 0.1667,
+      "evidence_error_max_s": 0.0,
+      "attribution_accuracy": 1.0
+    }
+  },
+  "mistakes": [],
+  "threshold_checks": [
+    {
+      "key": "precision",
+      "label": "精确率 precision",
+      "actual": 1.0,
+      "threshold": 0.9,
+      "operator": ">=",
+      "gap": 0.1,
+      "passed": true
+    },
+    {
+      "key": "recall",
+      "label": "召回率 recall",
+      "actual": 1.0,
+      "threshold": 0.85,
+      "operator": ">=",
+      "gap": 0.15,
+      "passed": true
+    },
+    {
+      "key": "reject_rate",
+      "label": "拒判率（安全阀）",
+      "actual": 0.1667,
+      "threshold": 0.1,
+      "operator": ">=",
+      "gap": 0.0667,
+      "passed": true
+    },
+    {
+      "key": "evidence_error_max_s",
+      "label": "证据秒点定位误差（秒）",
+      "actual": 0.0,
+      "threshold": 1.5,
+      "operator": "<=",
+      "gap": 1.5,
+      "passed": true
+    },
+    {
+      "key": "attribution_accuracy",
+      "label": "岗位归属正确率",
+      "actual": 1.0,
+      "threshold": 0.85,
+      "operator": ">=",
+      "gap": 0.15,
+      "passed": true
+    }
+  ],
+  "passed": true
+}
